@@ -1,0 +1,6 @@
+# Dépendances du projet TIPE Kuramoto
+# Installation : pip install -r requirements.txt
+
+numpy>=1.21
+scipy>=1.7
+matplotlib>=3.4

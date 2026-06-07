@@ -1,0 +1,11 @@
+# Fichiers compiles Python
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Fichiers systeme
+.DS_Store

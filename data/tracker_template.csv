@@ -1,0 +1,27 @@
+# Modele de fichier exporte depuis Tracker (logiciel d'analyse video).
+# Ce fichier ne contient PAS de vraies donnees : c'est un gabarit a remplir.
+#
+# Apres avoir pointe le centre de chaque chariot dans Tracker, exportez
+# les positions au cours du temps et collez-les ici (ou remplacez ce fichier
+# par votre export, en gardant les memes noms de colonnes).
+#
+# Colonnes :
+#   t  : temps (en secondes)
+#   x1 : position du chariot 1 (en metres ou cm, soyez coherent)
+#   x2 : position du chariot 2 (meme unite que x1)
+#
+# Les quelques lignes ci-dessous sont des valeurs FICTIVES d'illustration
+# (un battement schematique) uniquement pour que le script 05 puisse tourner
+# en demonstration. Remplacez-les par vos vraies mesures Tracker.
+t,x1,x2
+0.0,0.050,0.000
+0.1,0.047,0.010
+0.2,0.038,0.025
+0.3,0.022,0.039
+0.4,0.005,0.048
+0.5,-0.012,0.049
+0.6,-0.028,0.041
+0.7,-0.040,0.026
+0.8,-0.047,0.008
+0.9,-0.048,-0.011
+1.0,-0.041,-0.029

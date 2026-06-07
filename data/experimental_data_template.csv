@@ -1,0 +1,18 @@
+# Modele de fichier pour comparer plus tard avec des mesures reelles.
+# Ce fichier ne contient PAS de vraies donnees : c'est un gabarit a remplir.
+#
+# Idee : a partir de vos videos de metronomes (ou de tout systeme
+# d'oscillateurs couples), vous pourrez extraire une mesure de
+# synchronisation au cours du temps et la comparer aux simulations.
+#
+# Colonnes :
+#   t        : temps (en secondes)
+#   r_mesure : parametre d'ordre estime experimentalement (entre 0 et 1)
+#
+# Remplacez les lignes ci-dessous par vos propres mesures.
+t,r_mesure
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
